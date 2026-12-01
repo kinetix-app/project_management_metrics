@@ -6,20 +6,20 @@
   "hourlyRate": 22,
   "hours": {
     "planned": 4,
-    "earned": 2,
+    "earned": 4,
     "spent": 2,
     "budget": 137.58333333333331
   },
   "PV": 88,
-  "EV": 44,
+  "EV": 88,
   "AC": 44,
   "BAC": 3026.833333333333,
-  "CPI": 1.0,
-  "SPI": 0.5,
-  "EAC": 3026.833333333333,
-  "ETC": 2982.833333333333,
-  "VAC": 0.0,
-  "issuesClosed": 1,
+  "CPI": 2.0,
+  "SPI": 1.0,
+  "EAC": 1513.4166666666665,
+  "ETC": 1469.4166666666665,
+  "VAC": 1513.4166666666665,
+  "issuesClosed": 2,
   "issuesTotal": 39,
   "warnings": {
     "withoutExpectedHours": [
@@ -27,7 +27,9 @@
       "app#42",
       "app#130"
     ],
-    "closedWithoutSpentHours": [],
+    "closedWithoutSpentHours": [
+      "management#26"
+    ],
     "cancelled": []
   },
   "issues": [
@@ -493,7 +495,7 @@
     {
       "issue": "management#26",
       "title": "configure github project for a proper PM management",
-      "status": "In progress",
+      "status": "Done",
       "assignees": [
         "polma7",
         "tonicayuela"
@@ -502,7 +504,7 @@
       "expectedIsMean": false,
       "spentHours": null,
       "target": "2026-12-01",
-      "closed": null
+      "closed": "2026-12-01"
     },
     {
       "issue": "app#130",
