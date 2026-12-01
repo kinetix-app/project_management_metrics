@@ -1,0 +1,60 @@
+name: Daily metrics
+
+on:
+  schedule:
+    # UTC: 22:30 in Madrid (winter). Scheduled runs may start some minutes late.
+    - cron: "30 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-metrics
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    name: Generate and publish charts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Fetch issues
+        env:
+          # The default token cannot read the organization project or other repositories
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo "::error::The METRICS_TOKEN secret is not configured"
+            exit 1
+          fi
+          python fetch_issues.py
+
+      - name: Generate charts
+        run: python daily_metrics.py
+
+      - name: Publish charts
+        run: |
+          git add charts
+          if git diff --cached --quiet; then
+            echo "Nothing to publish"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add metrics for $(TZ=Europe/Madrid date +%F)"
+          # The downloaded issue files are not committed
+          git checkout -- .
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

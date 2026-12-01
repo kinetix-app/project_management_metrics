@@ -1,6 +1,7 @@
 
 import json
 import subprocess
+import sys
 from pathlib import Path
 
 PROJECT_ID = "PVT_kwDOFAa9Es4BlfeN"
@@ -77,6 +78,7 @@ def fetch_issue_dates():
                   createdAt
                   closedAt
                   state
+                  stateReason
                   repository {
                     nameWithOwner
                   }
@@ -194,6 +196,7 @@ def main():
             item["createdAt"] = issue["createdAt"]
             item["closedAt"] = issue["closedAt"]
             item["state"] = issue["state"]
+            item["stateReason"] = issue["stateReason"]
             item["issueNumber"] = issue["number"]
             item["repositoryName"] = issue["repository"]["nameWithOwner"]
             item["actualStart"] = issue["actualStart"]
@@ -225,4 +228,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except subprocess.CalledProcessError as error:
+        # Sin esto, el log de la Action no muestra el motivo del fallo de gh
+        print(error.stderr, file=sys.stderr)
+        raise

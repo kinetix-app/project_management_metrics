@@ -208,6 +208,47 @@ python3 gantt.py --all
 
 All charts are exported automatically as PNG images with a resolution of 200 DPI, making them suitable for sprint reviews, reports, and presentations.
 
+## Daily Metrics
+
+The `Daily metrics` GitHub Action runs every day at 21:30 UTC (it can also be started manually from the Actions tab). It fetches the latest data, generates the charts of the sprint that is active that day and commits them to a folder named after the sample date:
+
+```
+charts/2026-12-01/
+├── burnup_sprint3.png
+├── burndown_sprint3.png
+├── gantt_sprint3.png
+├── indicators_sprint3.png
+├── earned_value_sprint3.png
+├── hours_sprint3.png
+└── metrics.json
+```
+
+`metrics.json` stores the values of that day. The evolution charts (`earned_value` and `hours`) read the ones from previous days, so do not delete them.
+
+The Action needs a repository secret named `METRICS_TOKEN`: a classic personal access token with the `repo`, `read:org` and `read:project` scopes.
+
+### Cost and Earned Value
+
+```
+python3 earned_value.py --sprint 3
+```
+
+All values are hours × 22 €/h, and refer only to the sprint:
+
+| Value | Calculation |
+| ----- | ----------- |
+| BAC | Sum of `Expected hours` of the sprint issues |
+| PV  | `Expected hours` of the issues whose `Target date` has been reached |
+| EV  | `Expected hours` of the closed issues |
+| AC  | Sum of `Spent Hours`, including open issues |
+| CPI, SPI | EV / AC, EV / PV |
+| EAC, ETC, VAC | BAC / CPI, EAC − AC, BAC − EAC |
+
+- Issues without `Expected hours` use the mean of the sprint and are listed as warnings. Issues without `Target date` are planned for the last day.
+- Issues closed as not planned or duplicate are excluded from PV, EV and BAC, but their `Spent Hours` still count as cost.
+- Issues without sprint that are closed during the sprint are included.
+- `Spent Hours` has no history in GitHub, so the AC curve only exists from the first day the Action runs.
+
 ## 6. Data Sources and Limitations
 
 The metrics are calculated using data obtained from GitHub Projects and GitHub Issues.

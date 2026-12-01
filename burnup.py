@@ -67,7 +67,7 @@ def get_date_range(issues, sprint_number):
     return start, end
 
 
-def generate_burnup(issues, start, end, title, filename):
+def generate_burnup(issues, start, end, title, filename, output_dir=OUTPUT_DIR):
     if not issues:
         raise ValueError("No issues found for this selection.")
 
@@ -127,8 +127,8 @@ def generate_burnup(issues, start, end, title, filename):
     fig.autofmt_xdate()
     fig.tight_layout()
 
-    OUTPUT_DIR.mkdir(exist_ok=True)
-    output_path = OUTPUT_DIR / filename
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output_path = output_dir / filename
     fig.savefig(output_path, dpi=200)
     plt.show()
     plt.close(fig)
@@ -157,6 +157,13 @@ def main():
         help="Entire project",
     )
 
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=OUTPUT_DIR,
+        help="Folder where the PNG is saved (default: charts)",
+    )
+
     args = parser.parse_args()
 
     all_issues = load_issues()
@@ -178,7 +185,7 @@ def main():
         title = f"Sprint {args.sprint}"
         filename = f"burnup_sprint{args.sprint}.png"
 
-    generate_burnup(selected, start, end, title, filename)
+    generate_burnup(selected, start, end, title, filename, args.output_dir)
 
 
 if __name__ == "__main__":
