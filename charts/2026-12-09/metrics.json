@@ -5,26 +5,25 @@
   "sprintEnd": "2026-12-22",
   "hourlyRate": 22,
   "hours": {
-    "planned": 75.63888888888889,
-    "earned": 44.638888888888886,
-    "spent": 40.0,
-    "budget": 141.91666666666666
+    "planned": 74,
+    "earned": 56.5945945945946,
+    "spent": 49.0,
+    "budget": 140.1891891891892
   },
-  "PV": 1664.0555555555554,
-  "EV": 982.0555555555554,
-  "AC": 880.0,
-  "BAC": 3122.1666666666665,
-  "CPI": 1.1159722222222221,
-  "SPI": 0.590157914065369,
-  "EAC": 2797.710018668326,
-  "ETC": 1917.710018668326,
-  "VAC": 324.4566479983405,
-  "issuesClosed": 13,
+  "PV": 1628,
+  "EV": 1245.081081081081,
+  "AC": 1078.0,
+  "BAC": 3084.162162162162,
+  "CPI": 1.1549917264202978,
+  "SPI": 0.7647918188458729,
+  "EAC": 2670.2893982808023,
+  "ETC": 1592.2893982808023,
+  "VAC": 413.8727638813598,
+  "issuesClosed": 14,
   "issuesTotal": 39,
   "warnings": {
     "withoutExpectedHours": [
       "app#127",
-      "app#42",
       "app#130"
     ],
     "closedWithoutSpentHours": [
@@ -35,9 +34,61 @@
   },
   "issues": [
     {
+      "issue": "app#145",
+      "title": "As a Jam participant, I want to invite friends from within the app so they can join our shared training session.",
+      "status": "In review",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-05",
+      "closed": null
+    },
+    {
+      "issue": "app#43",
+      "title": "Kinetix-042: Finish participation without ending everyone's Jam",
+      "status": "In review",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-12",
+      "closed": null
+    },
+    {
+      "issue": "app#37",
+      "title": "Kinetix-036: See the participants in a Jam",
+      "status": "In review",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-05",
+      "closed": null
+    },
+    {
+      "issue": "app#41",
+      "title": "Kinetix-040: Publish a collaborative Jam post",
+      "status": "In review",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-09",
+      "closed": null
+    },
+    {
       "issue": "app#36",
       "title": "Kinetix-035: Create a Jam and join through a shared link",
-      "status": "In review",
+      "status": "Done",
       "assignees": [
         "Elcris1",
         "diogovitalv"
@@ -45,6 +96,32 @@
       "expectedHours": 12,
       "expectedIsMean": false,
       "spentHours": 10,
+      "target": "2026-12-05",
+      "closed": "2026-12-09"
+    },
+    {
+      "issue": "app#135",
+      "title": "Notify users about friend requests and acceptances",
+      "status": "In progress",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-05",
+      "closed": null
+    },
+    {
+      "issue": "app#136",
+      "title": "Notify users about likes and comments on their posts",
+      "status": "In progress",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": null,
       "target": "2026-12-05",
       "closed": null
     },
@@ -179,32 +256,6 @@
       "closed": null
     },
     {
-      "issue": "app#135",
-      "title": "Notify users about friend requests and acceptances",
-      "status": "Todo",
-      "assignees": [
-        "tonicayuela"
-      ],
-      "expectedHours": 3,
-      "expectedIsMean": false,
-      "spentHours": null,
-      "target": "2026-12-05",
-      "closed": null
-    },
-    {
-      "issue": "app#136",
-      "title": "Notify users about likes and comments on their posts",
-      "status": "Todo",
-      "assignees": [
-        "tonicayuela"
-      ],
-      "expectedHours": 3,
-      "expectedIsMean": false,
-      "spentHours": null,
-      "target": "2026-12-05",
-      "closed": null
-    },
-    {
       "issue": "app#137",
       "title": "Notify users about league invitations and round results",
       "status": "Todo",
@@ -302,7 +353,7 @@
       "assignees": [
         "Elcris1"
       ],
-      "expectedHours": 3.638888888888889,
+      "expectedHours": 3.5945945945945947,
       "expectedIsMean": true,
       "spentHours": null,
       "target": "2026-12-22",
@@ -348,19 +399,6 @@
       "closed": "2026-12-03"
     },
     {
-      "issue": "app#145",
-      "title": "As a Jam participant, I want to invite friends from within the app so they can join our shared training session.",
-      "status": "Todo",
-      "assignees": [
-        "diogovitalv"
-      ],
-      "expectedHours": 4,
-      "expectedIsMean": false,
-      "spentHours": null,
-      "target": "2026-12-05",
-      "closed": null
-    },
-    {
       "issue": "app#44",
       "title": "Kinetix-043: Allow any participant to finish the Jam for everyone",
       "status": "Todo",
@@ -369,47 +407,8 @@
       ],
       "expectedHours": 2,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 2,
       "target": "2026-12-12",
-      "closed": null
-    },
-    {
-      "issue": "app#43",
-      "title": "Kinetix-042: Finish participation without ending everyone's Jam",
-      "status": "Todo",
-      "assignees": [
-        "diogovitalv"
-      ],
-      "expectedHours": 3,
-      "expectedIsMean": false,
-      "spentHours": null,
-      "target": "2026-12-12",
-      "closed": null
-    },
-    {
-      "issue": "app#41",
-      "title": "Kinetix-040: Publish a collaborative Jam post",
-      "status": "Todo",
-      "assignees": [
-        "diogovitalv"
-      ],
-      "expectedHours": 3,
-      "expectedIsMean": false,
-      "spentHours": null,
-      "target": "2026-12-09",
-      "closed": null
-    },
-    {
-      "issue": "app#42",
-      "title": "Kinetix-041: Warn that collaborative Jam posts are public-only",
-      "status": "Todo",
-      "assignees": [
-        "diogovitalv"
-      ],
-      "expectedHours": 3.638888888888889,
-      "expectedIsMean": true,
-      "spentHours": null,
-      "target": "2026-12-09",
       "closed": null
     },
     {
@@ -423,19 +422,6 @@
       "expectedIsMean": false,
       "spentHours": null,
       "target": "2026-12-09",
-      "closed": null
-    },
-    {
-      "issue": "app#37",
-      "title": "Kinetix-036: See the participants in a Jam",
-      "status": "Todo",
-      "assignees": [
-        "diogovitalv"
-      ],
-      "expectedHours": 2,
-      "expectedIsMean": false,
-      "spentHours": null,
-      "target": "2026-12-05",
       "closed": null
     },
     {
@@ -494,6 +480,19 @@
       "closed": null
     },
     {
+      "issue": "app#42",
+      "title": "Kinetix-041: Warn that collaborative Jam posts are public-only",
+      "status": "In progress",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-09",
+      "closed": null
+    },
+    {
       "issue": "management#26",
       "title": "configure github project for a proper PM management",
       "status": "Done",
@@ -512,7 +511,7 @@
       "title": "application tutorial on first onboarding",
       "status": "Backlog",
       "assignees": [],
-      "expectedHours": 3.638888888888889,
+      "expectedHours": 3.5945945945945947,
       "expectedIsMean": true,
       "spentHours": null,
       "target": "2026-12-22",
@@ -544,5 +543,21 @@
       "target": "2026-12-19",
       "closed": "2026-12-02"
     }
-  ]
+  ],
+  "cumulative": {
+    "PV": 9153,
+    "EV": 7993.081081081081,
+    "AC": 6996.0,
+    "BAC": 9000,
+    "CPI": 1.142521595351784,
+    "SPI": 0.8732744543953983,
+    "EAC": 7877.312811079853,
+    "ETC": 881.3128110798534,
+    "VAC": 1122.6871889201466,
+    "previousSprints": {
+      "PV": 7525,
+      "EV": 6748,
+      "AC": 5918
+    }
+  }
 }
