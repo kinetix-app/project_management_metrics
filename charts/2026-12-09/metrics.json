@@ -7,18 +7,18 @@
   "hours": {
     "planned": 75.63888888888889,
     "earned": 44.638888888888886,
-    "spent": 11,
+    "spent": 40.0,
     "budget": 141.91666666666666
   },
   "PV": 1664.0555555555554,
   "EV": 982.0555555555554,
-  "AC": 242,
+  "AC": 880.0,
   "BAC": 3122.1666666666665,
-  "CPI": 4.058080808080808,
+  "CPI": 1.1159722222222221,
   "SPI": 0.590157914065369,
-  "EAC": 769.3702551337897,
-  "ETC": 527.3702551337897,
-  "VAC": 2352.796411532877,
+  "EAC": 2797.710018668326,
+  "ETC": 1917.710018668326,
+  "VAC": 324.4566479983405,
   "issuesClosed": 13,
   "issuesTotal": 39,
   "warnings": {
@@ -28,19 +28,26 @@
       "app#130"
     ],
     "closedWithoutSpentHours": [
-      "app#35",
-      "app#54",
-      "app#142",
-      "app#53",
-      "app#52",
       "app#127",
-      "app#129",
-      "app#51",
       "management#26"
     ],
     "cancelled": []
   },
   "issues": [
+    {
+      "issue": "app#36",
+      "title": "Kinetix-035: Create a Jam and join through a shared link",
+      "status": "In review",
+      "assignees": [
+        "Elcris1",
+        "diogovitalv"
+      ],
+      "expectedHours": 12,
+      "expectedIsMean": false,
+      "spentHours": 10,
+      "target": "2026-12-05",
+      "closed": null
+    },
     {
       "issue": "app#141",
       "title": "Edit published posts",
@@ -115,7 +122,7 @@
       ],
       "expectedHours": 2,
       "expectedIsMean": false,
-      "spentHours": 1,
+      "spentHours": 1.5,
       "target": "2026-12-17",
       "closed": "2026-12-04"
     },
@@ -128,7 +135,7 @@
       ],
       "expectedHours": 3,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 2.25,
       "target": "2026-12-16",
       "closed": "2026-12-03"
     },
@@ -232,7 +239,7 @@
       ],
       "expectedHours": 4,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 3,
       "target": "2026-12-04",
       "closed": "2026-12-03"
     },
@@ -245,7 +252,7 @@
       ],
       "expectedHours": 4,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 3,
       "target": "2026-12-05",
       "closed": "2026-12-03"
     },
@@ -271,7 +278,7 @@
       ],
       "expectedHours": 4,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 3,
       "target": "2026-12-12",
       "closed": "2026-12-03"
     },
@@ -284,7 +291,7 @@
       ],
       "expectedHours": 4,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 3,
       "target": "2026-12-12",
       "closed": "2026-12-03"
     },
@@ -323,7 +330,7 @@
       ],
       "expectedHours": 2,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 1.5,
       "target": "2026-12-12",
       "closed": "2026-12-04"
     },
@@ -336,7 +343,7 @@
       ],
       "expectedHours": 3,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 2.25,
       "target": "2026-12-04",
       "closed": "2026-12-03"
     },
@@ -458,20 +465,6 @@
       "closed": null
     },
     {
-      "issue": "app#36",
-      "title": "Kinetix-035: Create a Jam and join through a shared link",
-      "status": "In progress",
-      "assignees": [
-        "Elcris1",
-        "diogovitalv"
-      ],
-      "expectedHours": 12,
-      "expectedIsMean": false,
-      "spentHours": null,
-      "target": "2026-12-05",
-      "closed": null
-    },
-    {
       "issue": "management#23",
       "title": "MGMT-S2-03: Hold the Sprint 2 retrospective and record owned improvements",
       "status": "Done",
@@ -483,7 +476,7 @@
       ],
       "expectedHours": 2,
       "expectedIsMean": false,
-      "spentHours": 2,
+      "spentHours": 1.5,
       "target": "2026-11-30",
       "closed": "2026-11-30"
     },
@@ -547,7 +540,7 @@
       ],
       "expectedHours": 8,
       "expectedIsMean": false,
-      "spentHours": 5,
+      "spentHours": 6,
       "target": "2026-12-19",
       "closed": "2026-12-02"
     }
