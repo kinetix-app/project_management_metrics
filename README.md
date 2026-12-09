@@ -249,6 +249,8 @@ All values are hours × 22 €/h, and refer only to the sprint:
 - Issues without sprint that are closed during the sprint are included.
 - `Spent Hours` has no history in GitHub, so the AC curve only exists from the first day the Action runs.
 
+The indicators table also has a **Cumulative** column for the whole project: the PV, EV and AC of the previous sprints, as presented in the Sprint 2 review (`PREVIOUS_SPRINTS` in `earned_value.py`), plus those of the current sprint, measured against the Sprint 0 budget (`PROJECT_BAC`, €9,000).
+
 ## 6. Data Sources and Limitations
 
 The metrics are calculated using data obtained from GitHub Projects and GitHub Issues.

@@ -19,6 +19,23 @@ OUTPUT_DIR = Path("charts")
 TIMEZONE = ZoneInfo("Europe/Madrid")
 HOURLY_RATE = 22  # EUR per hour, as in the sprint reviews
 
+# Project budget set in Sprint 0, and the cumulative values of the previous
+# sprints as presented in the Sprint 2 review ("Cost and earned value" slide)
+PROJECT_BAC = 9000
+PREVIOUS_SPRINTS = {3: {"PV": 7525, "EV": 6748, "AC": 5918}}
+
+INDICATORS = (
+    ("PV (Planned Value)", "PV"),
+    ("EV (Earned Value)", "EV"),
+    ("AC (Actual Cost)", "AC"),
+    ("BAC (Budget at Completion)", "BAC"),
+    ("EAC (Estimate at Completion)", "EAC"),
+    ("ETC (Estimate to Completion)", "ETC"),
+    ("VAC (Variance at Completion)", "VAC"),
+    ("CPI (Cost Performance Index)", "CPI"),
+    ("SPI (Schedule Performance Index)", "SPI"),
+)
+
 
 def local_date(value):
     if not value:
@@ -146,6 +163,30 @@ def calculate(issues, sprint_number, start, end, day):
     }
 
 
+def cumulative(metrics):
+    """Project totals: previous sprints plus this one, against the project BAC."""
+    previous = PREVIOUS_SPRINTS.get(metrics["sprint"])
+    if previous is None:
+        return None
+
+    pv, ev, ac = (previous[key] + metrics[key] for key in ("PV", "EV", "AC"))
+    cpi = ev / ac if ac else None
+    eac = PROJECT_BAC / cpi if cpi else None
+
+    return {
+        "PV": pv,
+        "EV": ev,
+        "AC": ac,
+        "BAC": PROJECT_BAC,
+        "CPI": cpi,
+        "SPI": ev / pv if pv else None,
+        "EAC": eac,
+        "ETC": eac - ac if eac is not None else None,
+        "VAC": PROJECT_BAC - eac if eac is not None else None,
+        "previousSprints": previous,
+    }
+
+
 def load_history(charts_dir, current):
     """Daily metrics of the same sprint, ordered by date, ending in current."""
     history = {}
@@ -186,42 +227,50 @@ def format_dates(fig, ax):
 
 def plot_indicators(m, path):
     hours = m["hours"]
+    columns = [m]
+    labels = ["Indicator", f"Sprint {m['sprint']}"]
+    widths = [0.65, 0.35]
+    if m.get("cumulative"):
+        columns.append(m["cumulative"])
+        labels.append("Cumulative")
+        widths = [0.5, 0.25, 0.25]
+
     rows = [
-        ("PV (Planned Value)", euros(m["PV"])),
-        ("EV (Earned Value)", euros(m["EV"])),
-        ("AC (Actual Cost)", euros(m["AC"])),
-        ("BAC (Budget at Completion)", euros(m["BAC"])),
-        ("EAC (Estimate at Completion)", euros(m["EAC"])),
-        ("ETC (Estimate to Completion)", euros(m["ETC"])),
-        ("VAC (Variance at Completion)", euros(m["VAC"])),
-        ("CPI (Cost Performance Index)", ratio(m["CPI"])),
-        ("SPI (Schedule Performance Index)", ratio(m["SPI"])),
+        [name] + [
+            ratio(column[key]) if key in ("CPI", "SPI") else euros(column[key])
+            for column in columns
+        ]
+        for name, key in INDICATORS
     ]
 
-    fig, ax = plt.subplots(figsize=(9, 5))
+    fig, ax = plt.subplots(figsize=(10, 5))
     ax.axis("off")
     ax.set_title(f"Sprint {m['sprint']} — Cost and earned value ({m['date']})")
     table = ax.table(
         cellText=rows,
-        colLabels=("Indicator", f"Sprint {m['sprint']}"),
-        colWidths=(0.65, 0.35),
+        colLabels=labels,
+        colWidths=widths,
         cellLoc="left",
         loc="center",
     )
     table.auto_set_font_size(False)
     table.set_fontsize(11)
     table.scale(1, 1.7)
-    for column in (0, 1):
+    for column in range(len(labels)):
         table[0, column].set_text_props(weight="bold")
         table[0, column].set_facecolor("lightgray")
 
-    ax.text(
-        0.5, -0.06,
-        f"Planned {hours['planned']:.1f} h · Earned {hours['earned']:.1f} h · "
-        f"Spent {hours['spent']:.1f} h · Budget {hours['budget']:.1f} h · "
-        f"€{m['hourlyRate']}/h",
-        transform=ax.transAxes, ha="center",
-    )
+    notes = [
+        f"Sprint {m['sprint']}: planned {hours['planned']:.1f} h · "
+        f"earned {hours['earned']:.1f} h · spent {hours['spent']:.1f} h · "
+        f"budget {hours['budget']:.1f} h · €{m['hourlyRate']}/h"
+    ]
+    if m.get("cumulative"):
+        notes.append(
+            "Cumulative: previous sprints as presented in the Sprint 2 review "
+            f"+ Sprint {m['sprint']}, against the Sprint 0 budget"
+        )
+    ax.text(0.5, -0.1, "\n".join(notes), transform=ax.transAxes, ha="center")
     save(fig, path)
 
 
@@ -302,6 +351,7 @@ def main():
     start, end = sprint_range(issues, args.sprint)
     selected = select_issues(issues, args.sprint, start, end)
     metrics = calculate(selected, args.sprint, start, end, args.date)
+    metrics["cumulative"] = cumulative(metrics)
 
     output_dir = args.output_dir or OUTPUT_DIR / args.date.isoformat()
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -319,6 +369,12 @@ def main():
     for key in ("PV", "EV", "AC", "BAC", "EAC", "ETC", "VAC"):
         print(f"{key}: {euros(metrics[key])}")
     print(f"CPI: {ratio(metrics['CPI'])}  SPI: {ratio(metrics['SPI'])}")
+    total = metrics["cumulative"]
+    if total:
+        print("Cumulative: " + "  ".join(
+            f"{key}: {ratio(total[key]) if key in ('CPI', 'SPI') else euros(total[key])}"
+            for _, key in INDICATORS
+        ))
     for key, names in metrics["warnings"].items():
         if names:
             print(f"Warning, {key}: {', '.join(names)}")
