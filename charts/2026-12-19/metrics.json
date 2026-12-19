@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-19",
+  "sprint": 3,
+  "sprintStart": "2026-11-25",
+  "sprintEnd": "2026-12-22",
+  "hourlyRate": 22,
+  "hours": {
+    "planned": 153,
+    "earned": 122,
+    "spent": 107.0,
+    "budget": 185.0222222222222
+  },
+  "PV": 3366,
+  "EV": 2684,
+  "AC": 2354.0,
+  "BAC": 4070.4888888888886,
+  "CPI": 1.1401869158878504,
+  "SPI": 0.7973856209150327,
+  "EAC": 3570.018943533698,
+  "ETC": 1216.018943533698,
+  "VAC": 500.4699453551907,
+  "issuesClosed": 34,
+  "issuesTotal": 46,
+  "warnings": {
+    "withoutExpectedHours": [
+      "app#130"
+    ],
+    "closedWithoutSpentHours": [],
+    "cancelled": []
+  },
+  "issues": [
+    {
+      "issue": "app#137",
+      "title": "Notify users about league invitations and round results",
+      "status": "In review",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 2,
+      "target": "2026-12-08",
+      "closed": null
+    },
+    {
+      "issue": "app#138",
+      "title": "Notify users about shared training invitations and session closure",
+      "status": "Done",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-09",
+      "closed": "2026-12-16"
+    },
+    {
+      "issue": "app#44",
+      "title": "Kinetix-043: Allow any participant to finish the Jam for everyone",
+      "status": "In review",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-12",
+      "closed": null
+    },
+    {
+      "issue": "app#39",
+      "title": "Kinetix-038: See live participant training updates",
+      "status": "In review",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-09",
+      "closed": null
+    },
+    {
+      "issue": "app#40",
+      "title": "Kinetix-039: Retain individual workouts after shared training",
+      "status": "Done",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 2,
+      "target": "2026-12-12",
+      "closed": "2026-12-14"
+    },
+    {
+      "issue": "app#42",
+      "title": "Kinetix-041: Warn that collaborative Jam posts are public-only",
+      "status": "Done",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-09",
+      "closed": "2026-12-14"
+    },
+    {
+      "issue": "app#38",
+      "title": "Kinetix-037: Record each participant's own training",
+      "status": "In progress",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-05",
+      "closed": null
+    },
+    {
+      "issue": "app#41",
+      "title": "Kinetix-040: Publish a collaborative Jam post",
+      "status": "Done",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-09",
+      "closed": "2026-12-14"
+    },
+    {
+      "issue": "app#37",
+      "title": "Kinetix-036: See the participants in a Jam",
+      "status": "Done",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-05",
+      "closed": "2026-12-14"
+    },
+    {
+      "issue": "app#43",
+      "title": "Kinetix-042: Finish participation without ending everyone's Jam",
+      "status": "Done",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-12",
+      "closed": "2026-12-14"
+    },
+    {
+      "issue": "app#145",
+      "title": "As a Jam participant, I want to invite friends from within the app so they can join our shared training session.",
+      "status": "Done",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-05",
+      "closed": "2026-12-14"
+    },
+    {
+      "issue": "app#139",
+      "title": "View and manage in-app notifications",
+      "status": "Done",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-12",
+      "closed": "2026-12-12"
+    },
+    {
+      "issue": "app#135",
+      "title": "Notify users about friend requests and acceptances",
+      "status": "Done",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-05",
+      "closed": "2026-12-14"
+    },
+    {
+      "issue": "app#136",
+      "title": "Notify users about likes and comments on their posts",
+      "status": "Done",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 1,
+      "target": "2026-12-05",
+      "closed": "2026-12-14"
+    },
+    {
+      "issue": "app#36",
+      "title": "Kinetix-035: Create a Jam and join through a shared link",
+      "status": "Done",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 12,
+      "expectedIsMean": false,
+      "spentHours": 10,
+      "target": "2026-12-05",
+      "closed": "2026-12-09"
+    },
+    {
+      "issue": "app#149",
+      "title": "AI-Trainer: Proof of concept",
+      "status": "In progress",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 5,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-12",
+      "closed": null
+    },
+    {
+      "issue": "app#141",
+      "title": "Edit published posts",
+      "status": "Done",
+      "assignees": [
+        "diogovitalv"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-04",
+      "closed": "2026-12-03"
+    },
+    {
+      "issue": "app#144",
+      "title": "Edit completed workouts",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-18",
+      "closed": "2026-12-11"
+    },
+    {
+      "issue": "app#140",
+      "title": "Unify headers, buttons and navigation across core screens",
+      "status": "Todo",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 6,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-17",
+      "closed": null
+    },
+    {
+      "issue": "app#128",
+      "title": "highlight exercises which support AI form checker in exercise selection",
+      "status": "Todo",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-16",
+      "closed": null
+    },
+    {
+      "issue": "app-rest#50",
+      "title": "enable uploading of more image types upload",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 1.5,
+      "target": "2026-12-17",
+      "closed": "2026-12-04"
+    },
+    {
+      "issue": "app#35",
+      "title": "Kinetix-034: Share league challenges, penalties and results",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 2.25,
+      "target": "2026-12-16",
+      "closed": "2026-12-03"
+    },
+    {
+      "issue": "app#131",
+      "title": "Native UI QA and Sonarqube QA",
+      "status": "Todo",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 20,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-16",
+      "closed": null
+    },
+    {
+      "issue": "app#54",
+      "title": "Configure league round frequency and closing schedule",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-04",
+      "closed": "2026-12-03"
+    },
+    {
+      "issue": "app#142",
+      "title": "Configure league scoring and competition rules",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-05",
+      "closed": "2026-12-03"
+    },
+    {
+      "issue": "app#148",
+      "title": "Analyse exercise technique in real time on Android",
+      "status": "Todo",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-12",
+      "closed": null
+    },
+    {
+      "issue": "app#53",
+      "title": "Kinetix-052: Optionally publish a weekly result post",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-12",
+      "closed": "2026-12-03"
+    },
+    {
+      "issue": "app#52",
+      "title": "Kinetix-051: Select the weekly penalty through random roulette",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-12",
+      "closed": "2026-12-03"
+    },
+    {
+      "issue": "app#127",
+      "title": "enable users to make league images bigger when accepting invitations or seeing league information",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-05",
+      "closed": "2026-12-03"
+    },
+    {
+      "issue": "app#143",
+      "title": "Create and use custom exercises",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-12",
+      "closed": "2026-12-12"
+    },
+    {
+      "issue": "app#129",
+      "title": "exercise bookmarking and bookmark filter on exercise selection",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 1.5,
+      "target": "2026-12-12",
+      "closed": "2026-12-04"
+    },
+    {
+      "issue": "app#51",
+      "title": "Kinetix-050: Configure the league penalty pool",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 2.25,
+      "target": "2026-12-04",
+      "closed": "2026-12-03"
+    },
+    {
+      "issue": "app#134",
+      "title": "Enable Android push notifications and device registration",
+      "status": "Done",
+      "assignees": [
+        "tonicayuela"
+      ],
+      "expectedHours": 5,
+      "expectedIsMean": false,
+      "spentHours": 6,
+      "target": "2026-12-05",
+      "closed": "2026-12-12"
+    },
+    {
+      "issue": "management#23",
+      "title": "MGMT-S2-03: Hold the Sprint 2 retrospective and record owned improvements",
+      "status": "Done",
+      "assignees": [
+        "Elcris1",
+        "polma7",
+        "diogovitalv",
+        "tonicayuela"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 1.5,
+      "target": "2026-11-30",
+      "closed": "2026-11-30"
+    },
+    {
+      "issue": "app#146",
+      "title": "Expand the exercises supported by AI form checking",
+      "status": "In progress",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 6,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-05",
+      "closed": null
+    },
+    {
+      "issue": "management#26",
+      "title": "configure github project for a proper PM management",
+      "status": "Done",
+      "assignees": [
+        "polma7",
+        "tonicayuela"
+      ],
+      "expectedHours": 2,
+      "expectedIsMean": false,
+      "spentHours": 2,
+      "target": "2026-12-01",
+      "closed": "2026-12-01"
+    },
+    {
+      "issue": "app#130",
+      "title": "application tutorial on first onboarding",
+      "status": "Backlog",
+      "assignees": [],
+      "expectedHours": 4.022222222222222,
+      "expectedIsMean": true,
+      "spentHours": null,
+      "target": "2026-12-22",
+      "closed": null
+    },
+    {
+      "issue": "app#147",
+      "title": "Provide more detailed and actionable form-check feedback",
+      "status": "In progress",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": null,
+      "target": "2026-12-05",
+      "closed": null
+    },
+    {
+      "issue": "app#150",
+      "title": "enable application translations",
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 8,
+      "expectedIsMean": false,
+      "spentHours": 6,
+      "target": "2026-12-19",
+      "closed": "2026-12-02"
+    },
+    {
+      "issue": "app#168",
+      "title": "Share form-check analysis across exercise variants through spec inheritance",
+      "status": "Done",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 6,
+      "expectedIsMean": false,
+      "spentHours": 7,
+      "target": "2026-12-22",
+      "closed": "2026-12-18"
+    },
+    {
+      "issue": "app#169",
+      "title": "Support catalogue variants of push-ups, squats, curls and presses in form check",
+      "status": "Done",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 5,
+      "target": "2026-12-22",
+      "closed": "2026-12-18"
+    },
+    {
+      "issue": "app#170",
+      "title": "Analyze triceps dip technique",
+      "status": "Done",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 4,
+      "target": "2026-12-22",
+      "closed": "2026-12-18"
+    },
+    {
+      "issue": "app#171",
+      "title": "Analyze front raise technique",
+      "status": "Done",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-22",
+      "closed": "2026-12-18"
+    },
+    {
+      "issue": "app#172",
+      "title": "Analyze lateral raise technique",
+      "status": "Done",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 5,
+      "target": "2026-12-22",
+      "closed": "2026-12-18"
+    },
+    {
+      "issue": "app#173",
+      "title": "Analyze hip thrust technique",
+      "status": "Done",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 3,
+      "expectedIsMean": false,
+      "spentHours": 4,
+      "target": "2026-12-22",
+      "closed": "2026-12-18"
+    },
+    {
+      "issue": "app#174",
+      "title": "Analyze crunch technique",
+      "status": "Done",
+      "assignees": [
+        "polma7"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 3,
+      "target": "2026-12-22",
+      "closed": "2026-12-18"
+    }
+  ],
+  "cumulative": {
+    "PV": 10891,
+    "EV": 9432,
+    "AC": 8272.0,
+    "BAC": 9000,
+    "CPI": 1.1402321083172147,
+    "SPI": 0.8660361766596272,
+    "EAC": 7893.1297709923665,
+    "ETC": -378.8702290076335,
+    "VAC": 1106.8702290076335,
+    "previousSprints": {
+      "PV": 7525,
+      "EV": 6748,
+      "AC": 5918
+    }
+  }
+}
