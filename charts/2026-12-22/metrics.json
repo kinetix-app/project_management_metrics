@@ -5,30 +5,30 @@
   "sprintEnd": "2026-12-22",
   "hourlyRate": 22,
   "hours": {
-    "planned": 188.85416666666666,
-    "earned": 169,
-    "spent": 133.0,
-    "budget": 188.85416666666666
+    "planned": 185,
+    "earned": 185,
+    "spent": 151.0,
+    "budget": 185
   },
-  "PV": 4154.791666666666,
-  "EV": 3718,
-  "AC": 2926.0,
-  "BAC": 4154.791666666666,
-  "CPI": 1.2706766917293233,
-  "SPI": 0.8948703805846664,
-  "EAC": 3269.7472879684415,
-  "ETC": 343.74728796844147,
-  "VAC": 885.0443786982246,
-  "issuesClosed": 44,
-  "issuesTotal": 49,
+  "PV": 4070,
+  "EV": 4070,
+  "AC": 3322.0,
+  "BAC": 4070,
+  "CPI": 1.2251655629139073,
+  "SPI": 1.0,
+  "EAC": 3322.0,
+  "ETC": 0.0,
+  "VAC": 748.0,
+  "issuesClosed": 48,
+  "issuesTotal": 48,
   "warnings": {
-    "withoutExpectedHours": [
-      "app#130"
-    ],
+    "withoutExpectedHours": [],
     "closedWithoutSpentHours": [
       "app#140"
     ],
-    "cancelled": []
+    "cancelled": [
+      "app#148"
+    ]
   },
   "issues": [
     {
@@ -112,15 +112,15 @@
     {
       "issue": "app#128",
       "title": "highlight exercises which support AI form checker in exercise selection",
-      "status": "In review",
+      "status": "Done",
       "assignees": [
         "polma7"
       ],
       "expectedHours": 2,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 5,
       "target": "2026-12-16",
-      "closed": null
+      "closed": "2026-12-22"
     },
     {
       "issue": "app#183",
@@ -134,19 +134,6 @@
       "spentHours": 4,
       "target": "2026-12-21",
       "closed": "2026-12-21"
-    },
-    {
-      "issue": "app#148",
-      "title": "Analyse exercise technique in real time on Android",
-      "status": "In progress",
-      "assignees": [
-        "polma7"
-      ],
-      "expectedHours": 4,
-      "expectedIsMean": false,
-      "spentHours": null,
-      "target": "2026-12-12",
-      "closed": null
     },
     {
       "issue": "app#137",
@@ -518,15 +505,15 @@
     {
       "issue": "app#146",
       "title": "Expand the exercises supported by AI form checking",
-      "status": "In progress",
+      "status": "Done",
       "assignees": [
         "polma7"
       ],
       "expectedHours": 6,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 5,
       "target": "2026-12-05",
-      "closed": null
+      "closed": "2026-12-22"
     },
     {
       "issue": "management#26",
@@ -545,26 +532,28 @@
     {
       "issue": "app#130",
       "title": "application tutorial on first onboarding",
-      "status": "Backlog",
-      "assignees": [],
-      "expectedHours": 3.8541666666666665,
-      "expectedIsMean": true,
-      "spentHours": null,
+      "status": "Done",
+      "assignees": [
+        "Elcris1"
+      ],
+      "expectedHours": 4,
+      "expectedIsMean": false,
+      "spentHours": 4,
       "target": "2026-12-22",
-      "closed": null
+      "closed": "2026-12-22"
     },
     {
       "issue": "app#147",
       "title": "Provide more detailed and actionable form-check feedback",
-      "status": "In progress",
+      "status": "Done",
       "assignees": [
         "polma7"
       ],
       "expectedHours": 4,
       "expectedIsMean": false,
-      "spentHours": null,
+      "spentHours": 4,
       "target": "2026-12-05",
-      "closed": null
+      "closed": "2026-12-22"
     },
     {
       "issue": "app#150",
@@ -672,15 +661,15 @@
     }
   ],
   "cumulative": {
-    "PV": 11679.791666666666,
-    "EV": 10466,
-    "AC": 8844.0,
+    "PV": 11595,
+    "EV": 10818,
+    "AC": 9240.0,
     "BAC": 9000,
-    "CPI": 1.1834011759384895,
-    "SPI": 0.8960776269553895,
-    "EAC": 7605.197783298298,
-    "ETC": -1238.8022167017016,
-    "VAC": 1394.8022167017016,
+    "CPI": 1.1707792207792207,
+    "SPI": 0.9329883570504528,
+    "EAC": 7687.188019966723,
+    "ETC": -1552.811980033277,
+    "VAC": 1312.811980033277,
     "previousSprints": {
       "PV": 7525,
       "EV": 6748,
